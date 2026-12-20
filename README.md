@@ -9,7 +9,7 @@ One trading strategy or portfolio every trading day. The cards, the code and the
 ## How are these made?
 I type an idea in plain English. Something like *"buy Micron at every close, sell at the next open."*
 
-A team of AI agents takes it from there. They find the data, write the code, run the backtest, then try to prove the result wrong.
+A team of AI agents takes it from there. They find the data, write the code and run the backtest. Then they try to break the result, so the ones that hold up are worth trusting.
 
 I'm building the kit that runs them. It isn't out yet.
 

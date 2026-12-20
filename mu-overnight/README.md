@@ -17,7 +17,7 @@ Buy Micron (MU) at every close and sell at the next open, every night since 2007
 
 *Made with a kit I'm building. [What kit?](../README.md#how-are-these-made)*
 
-![The strategy](images/01.png)
+<a href="images/01.png"><img src="images/01.png" alt="The strategy" width="320"></a>
 
 All the cards are in [images](images).
 

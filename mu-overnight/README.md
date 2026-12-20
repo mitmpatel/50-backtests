@@ -15,6 +15,8 @@ Buy Micron (MU) at every close and sell at the next open, every night since 2007
 | Daytime only, no costs | $398 | -14.9% | -98% |
 | Just holding SPY | $74,020 | 10.6% | -55% |
 
+*Made with a kit I'm building. [What kit?](../README.md#how-are-these-made)*
+
 ![The strategy](images/01.png)
 
 All the cards are in [images](images).

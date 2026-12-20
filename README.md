@@ -1,11 +1,20 @@
-# Strategy and portfolio backtests
+# 50 backtests in 50 trading days
 
-Each folder is one idea: the cards, the code and the rules. Run any of them yourself.
+One trading strategy or portfolio every trading day. The cards, the code and the rules are all here, whether it wins or loses.
 
-| Idea | Type | Result |
-|---|---|---|
-| [Own Micron only while you sleep](mu-overnight) | Strategy | Beat holding, but from only 2 of 18 starting years |
+| Day | Idea | Type | Result |
+|---:|---|---|---|
+| 1 | [Own Micron only while you sleep](mu-overnight) | Strategy | Beat holding, but from only 2 of 18 starting years |
 
-*Hypothetical backtests. Not financial advice.*
+## How are these made?
+I type an idea in plain English. Something like *"buy Micron at every close, sell at the next open."*
 
-Code is under the [MIT license](LICENSE).
+A team of AI agents takes it from there. They find the data, write the code, run the backtest, then try to prove the result wrong.
+
+I'm building the kit that runs them. It isn't out yet.
+
+**Want to know when it is, or have an idea I should test?** Ask me on X: [@mitmpat](https://x.com/mitmpat)
+
+---
+
+*Hypothetical backtests. Not financial advice. Code is under the [MIT license](LICENSE).*

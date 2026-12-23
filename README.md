@@ -6,6 +6,7 @@ One trading strategy or portfolio every trading day. The cards, the code and the
 |---:|---|---|---|
 | 1 | [Own Micron only while you sleep](mu-overnight) | Strategy | Beat holding, but from only 2 of 18 starting years |
 | 2 | [39 space stocks, one set of rules](space-portfolio) | Portfolio | Beat the S&P 500, thanks to one stock |
+| 3 | [Buy the dip, but only the sharp ones](rsi2-dip-buy) | Strategy | Won 76% of trades, lost to holding |
 
 ## How are these made?
 I type an idea in plain English. Something like *"buy Micron at every close, sell at the next open."*
